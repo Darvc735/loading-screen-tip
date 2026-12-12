@@ -3,7 +3,7 @@ from pathlib import Path
 ENTRY = "Tip: Adulting is 90% loading. Please do not turn off your motivation while bills are being installed."
 
 def write_entry() -> None:
-    """Write the one-line entry to every output location available."""
+    """Write the one-line entry to each output location available."""
     for target in (Path("/output/entry.txt"), Path("output/entry.txt")):
         try:
             target.parent.mkdir(parents=True, exist_ok=True)
